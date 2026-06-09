@@ -1,9 +1,9 @@
 # My First Repo
 
-Welcom to my first GitHub repository!
+Welcome to my first GitHub repository!
 
-This project is a place to lern Git and GitHub basics.
+This project is a place to learn Git and GitHub basics.
 
 ## What is this?
 
-A simple starter project for practicing version controll with Git.
+A simple starter project for practicing version control with Git.
